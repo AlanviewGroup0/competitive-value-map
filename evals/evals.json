@@ -1,0 +1,29 @@
+{
+  "skill_name": "competitive-value-map",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "We sell a mid-market analytics platform, about $35k a year deals. There's basically one other player our size and the products look the same to buyers. Lately they've started undercutting us by 20% and we keep losing deals where the customer says 'you're both great, we'll take the cheaper one.' How do I stop losing on price?",
+      "expected_output": "Skill should interview for deal specifics (economic buyer, users, root causes, unique capability, pilot), then produce a filled value map with a real wedge, a four-move plan, a closing-conversation script, and a weakest-link note. Should not just dump generic differentiation advice.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "I've got a pilot kicking off next week with a prospect who's also evaluating a competitor that's cheaper than us. How should I set up the pilot so we actually win it instead of it turning into a feature bake-off?",
+      "expected_output": "Skill should focus on the pre-pilot alignment move: getting success criteria agreed up front, including at least one criterion only this vendor can hit, with the economic buyer present. Should still ground it by asking what the unique capability is.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Our buyers keep telling us our product and the competitor's are basically equal, so it comes down to price and brand and they have a bigger brand. How do I differentiate when the feature sets genuinely overlap a lot?",
+      "expected_output": "Skill should reframe away from feature-vs-feature toward root-cause analysis and finding a wedge capability, interview for specifics, and explain that if no real wedge exists it should say so honestly rather than fabricate one.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "honestly i'm not even sure why customers pick us over our main competitor. we win some and lose some but i don't really have hard data on it. and whenever a deal comes down to price we usually lose because they're cheaper. how do i actually figure out how to win these deals?",
+      "expected_output": "Skill should NOT demand the user name a wedge. It should validate that not knowing is normal, route to Step 1b (win/loss + happy-customer interviews), produce candidate wedge hypotheses, and build a provisional value map labeled as hypotheses-to-validate with validation as the first action.",
+      "files": []
+    }
+  ]
+}
